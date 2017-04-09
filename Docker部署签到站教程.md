@@ -8,6 +8,11 @@
 > ```
 > docker cp qiandao:/usr/src/app/database.db .
 > ```
+> 将备份的数据库拷贝到容器中(当前目录的database.db文件)
+> ```
+> docker cp database.db qiandao:/usr/src/app/
+> ```
+> 建议恢复数据库后立即重启容器,重启方法请见下方 **其他命令**  
 
 源项目地址 [点击访问][1]  
 
