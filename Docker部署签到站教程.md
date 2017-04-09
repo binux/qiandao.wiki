@@ -1,7 +1,7 @@
 # Docker部署签到站教程
 
 源项目地址 [点击访问][1]
-
+如何创建自己的Docker镜像,可参考本镜像的构建文件 [Dockerfile](https://github.com/fangzhengjin/qiandao/blob/master/Dockerfile)
 > **注:**
 > 如果你使用的系统已经预装Docker,或者你使用的是Docker容器平台,可以跳过安装Docker步骤  
 > 本教程配置后的站点使用的数据库默认为sqlite  
