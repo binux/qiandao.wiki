@@ -36,7 +36,7 @@
         ```
 3. Centos使用yum安装Docker  
 	如果在国内使用该方式,推荐使用阿里云的yum源,配置方法请百度  
-	1. 升级现有依赖（可选）  
+	1. 升级现有依赖（建议）  
 	    ```
 		yum update -y
 		```
@@ -48,14 +48,14 @@
         ```
 		service docker start
 		```
-4. **设置Docker服务项开机自启**  
+4. **设置Docker服务项开机自启**( **重要** )  
     ```
     systemctl enable docker
     ```
 
 ### 二、下载/更新Docker镜像
 
-1. 国内主机拉/更新取镜像  
+1. 国内主机拉取/更新镜像  
     ```
 	docker pull daocloud.io/fangzhengjin/qiandao
 	```
@@ -86,7 +86,7 @@
 		
 	2. **设置容器重启动策略**  
 	    重启动策略有以下三种：
-        1. 始终重启
+        1. 始终重启(可用作开机自启,前提是Docker服务必须开机自启动)
             ```
             --restart=always
             ```
@@ -98,7 +98,7 @@
             ```
             --restart=on-failure:5
             ```
-        3. 不重启
+        3. 不重启(**默认**)
             ```
             --restart=no
             ```
