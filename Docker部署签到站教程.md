@@ -171,6 +171,10 @@
 	docker rm -v qiandao
 	```
     使用参数 -v 的作用是为了确保删除容器自动创建的Volume
+4. 启动docker时自动启动容器  
+    ```
+	docker update --restart=always qiandao
+	```
 ### 七、站点其他配置  
 
 其他站点配置请参考 [配置说明][2]
